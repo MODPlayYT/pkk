@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путь к карьере 2026 | Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/success-stories.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    <main class="container mx-auto px-4 py-12">
+        <custom-success-stories></custom-success-stories>
+
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-indigo-800 mb-4">Путь к карьере 2026</h1>
+                <p class="text-xl text-gray-600">Регистрация на конкурс для талантливых специалистов с инвалидностью</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+<div class="md:flex">
+                    <div class="md:w-1/2 bg-indigo-700 p-8 text-white">
+                        <h2 class="text-2xl font-bold mb-4">О конкурсе</h2>
+                        <p class="mb-6">Конкурс помогает людям с инвалидностью получить работу мечты в ведущих российских и международных компаниях.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1"></i>
+                                <span>Образовательная программа от топ-компаний</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1"></i>
+                                <span>80% финалистов успешно трудоустраиваются</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check" class="mr-2 mt-1"></i>
+                                <span>Возможность получить оффер на работу</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="md:w-1/2 p-8">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-6">Регистрационная анкета</h2>
+                        <form id="registrationForm" class="space-y-4">
+                            <div>
+                                <label for="fullName" class="block text-gray-700 mb-1">ФИО</label>
+                                <input type="text" id="fullName" name="fullName" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-1">Email</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-gray-700 mb-1">Телефон</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+
+                            <div>
+                                <label for="education" class="block text-gray-700 mb-1">Образование</label>
+                                <input type="text" id="education" name="education" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            </div>
+
+                            <div>
+                                <label for="disability" class="block text-gray-700 mb-1">Тип инвалидности</label>
+                                <select id="disability" name="disability" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                                    <option value="">Выберите тип</option>
+                                    <option value="vision">Нарушение зрения</option>
+                                    <option value="hearing">Нарушение слуха</option>
+                                    <option value="mobility">Нарушение опорно-двигательного аппарата</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="essay" class="block text-gray-700 mb-1">Эссе на тему "Я и моя будущая работа"</label>
+                                <textarea id="essay" name="essay" rows="6" required class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                            </div>
+
+                            <div class="flex items-center">
+                                <input type="checkbox" id="consent" name="consent" required class="mr-2">
+                                <label for="consent" class="text-gray-700">Я согласен на обработку персональных данных</label>
+                            </div>
+
+                            <button type="submit" class="w-full bg-indigo-600 text-white py-3 px-4 rounded-lg hover:bg-indigo-700 transition duration-200 font-medium">
+                                Отправить заявку
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Ваша заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
